@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-11-30T23:51:08Z",
+ "builtAt": "2026-12-04T11:05:26Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -18280,6 +18280,18 @@
    "desc": "born 1766.01.01; master draughtsman; painter (1766–1839)",
    "born": 1766,
    "died": 1839
+  },
+  {
+   "file": "exhibitions/Q90.json",
+   "type": "exhibitions",
+   "qid": "Q90",
+   "name": "Paris",
+   "rows": 1016,
+   "bytes": 895728,
+   "gzipBytes": 186962,
+   "sha256": "51f391be75dcd26129d0162913077e166524ac1b3277ebf910c4252fd3db5ad5",
+   "builtAt": "2026-12-04T11:05:07Z",
+   "desc": null
   }
  ]
 }
