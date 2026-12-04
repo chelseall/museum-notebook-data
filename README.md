@@ -9,3 +9,5 @@ Ready-made catalogue files for the Museum Notebook app: museums, artworks and ar
 Facts come from Wikidata (CC0). Short summaries of museums, artists and pieces are the first sentences of English Wikipedia articles (CC BY-SA 4.0) and carry the article title for the link. Images are not hosted here: each pointer carries the Commons licence and credit.
 
 Exhibitions (`exhibitions/`) include data from Que faire à Paris (Ville de Paris), and opening hours in city files marked `openstreetmap` are © OpenStreetMap contributors; both are under the Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/
+
+School holiday dates (used for closed days) come from the national school calendar of the Ministère de l'Éducation nationale (data.education.gouv.fr, Licence Ouverte 2.0).
