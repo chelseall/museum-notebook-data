@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-04T11:05:26Z",
+ "builtAt": "2026-12-04T16:32:41Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -20,11 +20,11 @@
    "type": "city",
    "qid": "Q90",
    "name": "Paris",
-   "rows": 286,
-   "bytes": 50727,
-   "gzipBytes": 16137,
-   "sha256": "7617e8bb7063cc0ccd2f65d89514ea7d7c1e9c065b254b126f3639f516b95705",
-   "builtAt": "2026-11-28T11:36:56Z",
+   "rows": 292,
+   "bytes": 67143,
+   "gzipBytes": 17993,
+   "sha256": "3b171fe9c384594640683a0c30670e834e78def4c6eed7befdc749c55870d9d4",
+   "builtAt": "2026-12-04T16:14:08Z",
    "desc": "capital and most populous city in France"
   },
   {
@@ -18286,11 +18286,11 @@
    "type": "exhibitions",
    "qid": "Q90",
    "name": "Paris",
-   "rows": 1016,
-   "bytes": 895728,
-   "gzipBytes": 186962,
-   "sha256": "51f391be75dcd26129d0162913077e166524ac1b3277ebf910c4252fd3db5ad5",
-   "builtAt": "2026-12-04T11:05:07Z",
+   "rows": 1162,
+   "bytes": 1106185,
+   "gzipBytes": 233901,
+   "sha256": "d8fea4bda7ce52d4d2bc128c072fe1de877df5c7d71c599a58edde9aaf209c99",
+   "builtAt": "2026-12-04T16:32:33Z",
    "desc": null
   }
  ]

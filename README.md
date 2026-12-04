@@ -7,3 +7,5 @@ Ready-made catalogue files for the Museum Notebook app: museums, artworks and ar
 - Files are rebuilt by a script in the app repository; do not edit by hand. Format version 1; a breaking change would go under `v2/`.
 
 Facts come from Wikidata (CC0). Short summaries of museums, artists and pieces are the first sentences of English Wikipedia articles (CC BY-SA 4.0) and carry the article title for the link. Images are not hosted here: each pointer carries the Commons licence and credit.
+
+Exhibitions (`exhibitions/`) include data from Que faire à Paris (Ville de Paris), and opening hours in city files marked `openstreetmap` are © OpenStreetMap contributors; both are under the Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/
