@@ -11,3 +11,5 @@ Facts come from Wikidata (CC0). Short summaries of museums, artists and pieces a
 Exhibitions (`exhibitions/`) include data from Que faire à Paris (Ville de Paris), and opening hours in city files marked `openstreetmap` are © OpenStreetMap contributors; both are under the Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/
 
 School holiday dates (used for closed days) come from the national school calendar of the Ministère de l'Éducation nationale (data.education.gouv.fr, Licence Ouverte 2.0).
+
+Rouen exhibitions (`exhibitions/Q30974.json`) include data from the Agenda de la Métropole Rouen Normandie (data.metropole-rouen-normandie.fr, Licence Ouverte 2.0).

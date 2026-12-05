@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-04T21:37:52Z",
+ "builtAt": "2026-12-05T13:16:50Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -50,6 +50,18 @@
    "sha256": "0af41ae40ac691399cf19e82f88d7035de28c9943bcbce28cc30a0773e6bd48b",
    "builtAt": "2026-11-28T11:36:56Z",
    "desc": "French city and commune in Yvelines, in Île-de-France"
+  },
+  {
+   "file": "city/Q30974.json",
+   "type": "city",
+   "qid": "Q30974",
+   "name": "Rouen",
+   "rows": 13,
+   "bytes": 4533,
+   "gzipBytes": 1428,
+   "sha256": "f586f8c01f8a10e335e389287b0ee04c31f26e9575ffa82f32b16e4126147faf",
+   "builtAt": "2026-12-05T13:15:40Z",
+   "desc": "commune in Seine-Maritime, France"
   },
   {
    "file": "index/artists.json",
@@ -166,6 +178,19 @@
    "builtAt": "2026-11-30T23:41:35Z",
    "desc": "museum for the traditional art of Africa, Asia, Oceania, and the Americas in Paris, France",
    "pieces": 190
+  },
+  {
+   "file": "museum/Q476516.json",
+   "type": "museum",
+   "qid": "Q476516",
+   "name": "Rouen Cathedral",
+   "rows": 142,
+   "bytes": 18552,
+   "gzipBytes": 3692,
+   "sha256": "638c38c0427d715530651f0f719561481e82748f10637134a9074e969e31e7ec",
+   "builtAt": "2026-12-05T13:11:35Z",
+   "desc": "cathedral located in Seine-Maritime, in France",
+   "pieces": 142
   },
   {
    "file": "museum/Q547789.json",
@@ -948,6 +973,19 @@
    "pieces": 1
   },
   {
+   "file": "museum/Q3086934.json",
+   "type": "museum",
+   "qid": "Q3086934",
+   "name": "Musée des Beaux-Arts de Rouen",
+   "rows": 313,
+   "bytes": 89738,
+   "gzipBytes": 29623,
+   "sha256": "217ee74c38357b6d17252632a97585a1ce13b42168f3febd1f8ffdb342da5749",
+   "builtAt": "2026-12-05T13:13:14Z",
+   "desc": "Art museum in Rouen, France",
+   "pieces": 313
+  },
+  {
    "file": "museum/Q3094622.json",
    "type": "museum",
    "qid": "Q3094622",
@@ -997,6 +1035,19 @@
    "sha256": "9f177172f9b370778800af2350131ba8c2aca72c4db1942fd77027aea72eed43",
    "builtAt": "2026-11-30T23:41:31Z",
    "desc": "museum in Paris",
+   "pieces": 1
+  },
+  {
+   "file": "museum/Q3329160.json",
+   "type": "museum",
+   "qid": "Q3329160",
+   "name": "Musée Flaubert",
+   "rows": 1,
+   "bytes": 893,
+   "gzipBytes": 542,
+   "sha256": "a8c63499967d9932432454fb7858ebb0e0fa610752dd0221da21226bd1569e57",
+   "builtAt": "2026-12-05T13:10:06Z",
+   "desc": "museum in France",
    "pieces": 1
   },
   {
@@ -1089,6 +1140,32 @@
    "builtAt": "2026-11-30T23:41:31Z",
    "desc": "museum in France (1795)",
    "pieces": 1
+  },
+  {
+   "file": "museum/Q3330534.json",
+   "type": "museum",
+   "qid": "Q3330534",
+   "name": "Musée départemental des antiquités",
+   "rows": 5,
+   "bytes": 2111,
+   "gzipBytes": 1134,
+   "sha256": "a72f6707e1b9b1780fbf015e3c94511f2d302f6826a5c143d7e3073a84f9af74",
+   "builtAt": "2026-12-05T13:10:46Z",
+   "desc": "museum in Rouen, France",
+   "pieces": 5
+  },
+  {
+   "file": "museum/Q3330703.json",
+   "type": "museum",
+   "qid": "Q3330703",
+   "name": "musée national de l'Éducation",
+   "rows": 4,
+   "bytes": 1727,
+   "gzipBytes": 978,
+   "sha256": "512384123c75871ef89b82c45f995a081f482c44562bd407fa5b0cd4f5c253c1",
+   "builtAt": "2026-12-05T13:10:29Z",
+   "desc": "French Education Museum",
+   "pieces": 4
   },
   {
    "file": "museum/Q3330726.json",
@@ -18291,6 +18368,18 @@
    "gzipBytes": 234041,
    "sha256": "eddd9fd3ad3762620e4e9efd8ecaab55f107d88f8d9f4e1d4e3510cb8969b898",
    "builtAt": "2026-12-04T21:37:49Z",
+   "desc": null
+  },
+  {
+   "file": "exhibitions/Q30974.json",
+   "type": "exhibitions",
+   "qid": "Q30974",
+   "name": "Rouen",
+   "rows": 9,
+   "bytes": 4313,
+   "gzipBytes": 1115,
+   "sha256": "d4786dc5bce8e9919bdcfea163cf6736192d1e326dd0f6306719da1d51d6b8d0",
+   "builtAt": "2026-12-05T13:16:32Z",
    "desc": null
   }
  ]
