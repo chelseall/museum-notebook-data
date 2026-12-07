@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-05T13:16:50Z",
+ "builtAt": "2026-12-07T16:25:38Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -21,10 +21,10 @@
    "qid": "Q90",
    "name": "Paris",
    "rows": 292,
-   "bytes": 68208,
-   "gzipBytes": 18287,
-   "sha256": "371e8d47823f901759c9bdee8a2a4198d6ab0481206168d14328f35410d51f3a",
-   "builtAt": "2026-12-04T21:09:39Z",
+   "bytes": 68200,
+   "gzipBytes": 18291,
+   "sha256": "c5b016b3fd628cd085e1e7d2cce8dbc2e58fe9ab109ced278d5b9bfa2cd92793",
+   "builtAt": "2026-12-07T16:25:35Z",
    "desc": "capital and most populous city in France"
   },
   {
@@ -180,6 +180,19 @@
    "pieces": 190
   },
   {
+   "file": "museum/Q457318.json",
+   "type": "museum",
+   "qid": "Q457318",
+   "name": "Grand Palais",
+   "rows": 14,
+   "bytes": 4050,
+   "gzipBytes": 1804,
+   "sha256": "d13522396f1b4345c40996c17e58bd36b848e77c09fb9a2008a3b82f3e07181e",
+   "builtAt": "2026-12-07T16:24:00Z",
+   "desc": "museum in Paris, France",
+   "pieces": 14
+  },
+  {
    "file": "museum/Q476516.json",
    "type": "museum",
    "qid": "Q476516",
@@ -191,6 +204,19 @@
    "builtAt": "2026-12-05T13:11:35Z",
    "desc": "cathedral located in Seine-Maritime, in France",
    "pieces": 142
+  },
+  {
+   "file": "museum/Q537515.json",
+   "type": "museum",
+   "qid": "Q537515",
+   "name": "Cité de l'architecture et du patrimoine",
+   "rows": 3,
+   "bytes": 1987,
+   "gzipBytes": 1009,
+   "sha256": "4f25d7de805b0bb4e3f0a97e00cfb4d0bc2b4c8440d33c1c298841e92a01ff88",
+   "builtAt": "2026-12-07T16:23:45Z",
+   "desc": "architecture museum in Paris, France",
+   "pieces": 3
   },
   {
    "file": "museum/Q547789.json",
@@ -414,6 +440,19 @@
    "pieces": 23
   },
   {
+   "file": "museum/Q857276.json",
+   "type": "museum",
+   "qid": "Q857276",
+   "name": "Musée d'art moderne de Paris",
+   "rows": 1804,
+   "bytes": 257491,
+   "gzipBytes": 63107,
+   "sha256": "9fcd55c6d857de2032e3f0c63e0db6ebdca7b4d46309f67d297cbf594f5719b8",
+   "builtAt": "2026-12-07T16:24:47Z",
+   "desc": "museum dedicated to modern and contemporary art of the 20th and 21st centuries, Paris",
+   "pieces": 1804
+  },
+  {
    "file": "museum/Q860166.json",
    "type": "museum",
    "qid": "Q860166",
@@ -555,6 +594,19 @@
    "builtAt": "2026-11-30T23:41:32Z",
    "desc": "building in Paris, France",
    "pieces": 5
+  },
+  {
+   "file": "museum/Q1319378.json",
+   "type": "museum",
+   "qid": "Q1319378",
+   "name": "Musée des Arts Décoratifs",
+   "rows": 312,
+   "bytes": 82844,
+   "gzipBytes": 26403,
+   "sha256": "1bc5085809b480c8b1b4536212bc500c20764b2418b3d26602f1a20163aa3ff7",
+   "builtAt": "2026-12-07T16:24:32Z",
+   "desc": "museum of the decorative arts and design located in the Louvre's northwest wing, Paris",
+   "pieces": 312
   },
   {
    "file": "museum/Q1327886.json",
@@ -737,6 +789,19 @@
    "builtAt": "2026-11-30T23:41:32Z",
    "desc": "museum dedicated to the history of Parisian hospitals",
    "pieces": 11
+  },
+  {
+   "file": "museum/Q2059518.json",
+   "type": "museum",
+   "qid": "Q2059518",
+   "name": "Hôtel de la Marine",
+   "rows": 34,
+   "bytes": 8426,
+   "gzipBytes": 2911,
+   "sha256": "938f2ff4c63327d505545b563a5b207646fa998f74c0d78f9e50057e3c5f18b7",
+   "builtAt": "2026-12-07T16:23:32Z",
+   "desc": "historic building in Paris, France",
+   "pieces": 34
   },
   {
    "file": "museum/Q2090916.json",
