@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-07T16:25:38Z",
+ "builtAt": "2026-12-11T23:46:27Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -50,6 +50,18 @@
    "sha256": "0af41ae40ac691399cf19e82f88d7035de28c9943bcbce28cc30a0773e6bd48b",
    "builtAt": "2026-11-28T11:36:56Z",
    "desc": "French city and commune in Yvelines, in Île-de-France"
+  },
+  {
+   "file": "city/Q8646.json",
+   "type": "city",
+   "qid": "Q8646",
+   "name": "Hong Kong",
+   "rows": 41,
+   "bytes": 8837,
+   "gzipBytes": 3314,
+   "sha256": "932743a90acc97518d03e64acbaade6502edc92f0e4d2de924d663dd7e49ec73",
+   "builtAt": "2026-12-11T23:46:24Z",
+   "desc": "city and special administrative region of China"
   },
   {
    "file": "city/Q30974.json",
@@ -479,6 +491,19 @@
    "pieces": 388
   },
   {
+   "file": "museum/Q866615.json",
+   "type": "museum",
+   "qid": "Q866615",
+   "name": "Hong Kong Maritime Museum",
+   "rows": 1,
+   "bytes": 1392,
+   "gzipBytes": 714,
+   "sha256": "904d2d4961d803de1031b4154fa194738c7a4396c7d764313d9bdabbdd4ae92f",
+   "builtAt": "2026-12-11T23:10:34Z",
+   "desc": "museum in Hong Kong",
+   "pieces": 1
+  },
+  {
    "file": "museum/Q899223.json",
    "type": "museum",
    "qid": "Q899223",
@@ -490,6 +515,19 @@
    "builtAt": "2026-11-30T23:41:31Z",
    "desc": "museum in Paris, France",
    "pieces": 1
+  },
+  {
+   "file": "museum/Q908216.json",
+   "type": "museum",
+   "qid": "Q908216",
+   "name": "Hong Kong Museum of Art",
+   "rows": 3,
+   "bytes": 1977,
+   "gzipBytes": 1015,
+   "sha256": "effea394d283cf303b4b2df2c741020b2a791d5dd545749f4c5e8146303c866e",
+   "builtAt": "2026-12-11T23:11:51Z",
+   "desc": "art museum in Hong Kong",
+   "pieces": 3
   },
   {
    "file": "museum/Q946883.json",
@@ -1285,6 +1323,19 @@
    "pieces": 1
   },
   {
+   "file": "museum/Q10851500.json",
+   "type": "museum",
+   "qid": "Q10851500",
+   "name": "M+",
+   "rows": 5,
+   "bytes": 2440,
+   "gzipBytes": 1263,
+   "sha256": "a514242d40e3aa28fb279c2a7273279f5f32c2741274097c8852335708112f96",
+   "builtAt": "2026-12-11T23:12:21Z",
+   "desc": "museum in Hong Kong",
+   "pieces": 5
+  },
+  {
    "file": "museum/Q15305978.json",
    "type": "museum",
    "qid": "Q15305978",
@@ -1361,6 +1412,19 @@
    "builtAt": "2026-11-30T23:41:32Z",
    "desc": "art gallery in Paris (France)",
    "pieces": 4
+  },
+  {
+   "file": "museum/Q28121712.json",
+   "type": "museum",
+   "qid": "Q28121712",
+   "name": "Hong Kong Palace Museum",
+   "rows": 1,
+   "bytes": 1444,
+   "gzipBytes": 763,
+   "sha256": "9d35d22b1c8e3f15ac4b27b8585e47996cb7aac3626ad4ea90fbe8fd4ef00604",
+   "builtAt": "2026-12-11T23:10:51Z",
+   "desc": "art and history museum in West Kowloon Cultural District, Hong Kong, China",
+   "pieces": 1
   },
   {
    "file": "museum/Q28154555.json",
