@@ -1,6 +1,6 @@
 {
  "v": 1,
- "builtAt": "2026-12-11T23:46:27Z",
+ "builtAt": "2026-12-13T13:48:16Z",
  "generator": "MuseumNotebookCatalogue/1.0",
  "files": [
   {
@@ -1327,13 +1327,13 @@
    "type": "museum",
    "qid": "Q10851500",
    "name": "M+",
-   "rows": 5,
-   "bytes": 2440,
-   "gzipBytes": 1263,
-   "sha256": "a514242d40e3aa28fb279c2a7273279f5f32c2741274097c8852335708112f96",
-   "builtAt": "2026-12-11T23:12:21Z",
+   "rows": 8230,
+   "bytes": 1784074,
+   "gzipBytes": 415473,
+   "sha256": "966b71f266497259035b705051ee4f8ec81808bc93e56f9c4e07fa3417424bd1",
+   "builtAt": "2026-12-13T13:47:16Z",
    "desc": "museum in Hong Kong",
-   "pieces": 5
+   "pieces": 8230
   },
   {
    "file": "museum/Q15305978.json",
